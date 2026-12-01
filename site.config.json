@@ -11,10 +11,10 @@
   "themeColor": "#FFFFFF",
   "brand": {
     "logoText": "Template check",
-    "logo": "",
+    "logo": "/assets/img/brand/logo.webp",
     "logoDark": "",
-    "logoMark": "/assets/img/logo-mark.svg",
-    "favicon": "",
+    "logoMark": "/assets/img/brand/logo.webp",
+    "favicon": "/assets/img/brand/logo.webp",
     "defaultOgImage": "/assets/img/og-default.svg"
   },
   "contact": {

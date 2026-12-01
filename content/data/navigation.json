@@ -3,36 +3,41 @@
   "header": {
     "items": [
       {
-        "label": "Blog",
-        "url": "/blog.html"
+        "label": "Menu",
+        "url": "/menu.html"
       },
       {
-        "label": "About",
-        "url": "/about.html"
+        "label": "Our story",
+        "url": "/story.html"
+      },
+      {
+        "label": "Private dining",
+        "url": "/private-dining.html"
+      },
+      {
+        "label": "Reservations",
+        "url": "/reservations.html"
+      },
+      {
+        "label": "Visit us",
+        "url": "/contact.html"
       }
     ],
     "cta": {
-      "label": "Contact us",
-      "url": "/contact.html"
+      "label": "Book a table",
+      "url": "/reservations.html"
     }
   },
   "footer": [
     {
-      "title": "Pages",
+      "title": "Explore",
       "links": [
         {
-          "label": "About",
-          "url": "/about.html"
-        },
-        {
-          "label": "Blog",
-          "url": "/blog.html"
-        },
-        {
-          "label": "Contact",
-          "url": "/contact.html"
+          "label": "Home",
+          "url": "/"
         }
-      ]
+      ],
+      "auto": true
     }
   ],
   "legal": [
@@ -51,14 +56,16 @@
       "layout": "right",
       "sticky": true,
       "style": "floating",
+      "transparent": false,
       "shrink": true
     },
     "footer": {
       "theme": "dark",
+      "layout": "columns",
       "showTagline": true,
       "showContact": true,
-      "copyright": "",
-      "showSocial": true
+      "showSocial": true,
+      "copyright": ""
     }
   }
 }
